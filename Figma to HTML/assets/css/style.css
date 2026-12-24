@@ -325,6 +325,7 @@
 
 .btn1 {
     text-align: center;
+    margin-bottom: 50px;
 }
 
 .sec-4 {
@@ -360,38 +361,78 @@
     padding: 20px;
 }
 
-.card-certi{
-    border-radius: 8px;
-    border: 1px solid rgba(242, 244, 247, 1);
-    box-shadow: 0px 0px 10px rgba(0, 47, 88, 0.08);
+.card-certi {
     margin-top: 40px;
 }
-.card{
+
+.card {
     display: flex;
     gap: 20px;
     padding: 20px 0px;
     justify-content: space-between;
+    box-shadow: 0px 0px 10px #ccc;
 }
 
-.content-certi h4{
+.content-certi h4 {
     font-size: 20px;
     font-weight: 600;
     line-height: 100%;
     padding: 10px 0px;
 }
 
-.content-certi p{
+.content-certi p {
     font-size: 16px;
     line-height: 24px;
 }
 
-.content-img img:nth-child(1){
-    padding: 20px;
-    position: absolute;
+.card {
+    border: 1px solid rgba(242, 244, 247, 1);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 1);
+    margin: 15px 0px;
+    align-items: center;
+    display: flex;
 }
-.content-img img:nth-child(2){
+
+.content-img {
+    padding: 0px 18px;
     position: relative;
-    right: 27px;
-    top: 35px;
-    left: 33px;
+    display: inline-block;
+}
+
+.content-img img {
+    display: block;
+    width: 74px;
+    height: 74px;
+    border-radius: 4px;
+}
+
+.content-img span img {
+    width: 48px;
+    height: 48px;
+    position: absolute;
+    top: 15px;
+    left: 31px;
+}
+
+.certi-right {
+    width: 50%;
+    position: relative;
+}
+.certi-right div:nth-child(1){
+    position: absolute;
+    top: -25px;
+    z-index: 1;
+    left: 30px;
+}
+.certi-right div:nth-child(2) {
+    z-index: 99;
+    position: relative;
+    left: 69px;
+}
+.certi-right div:nth-child(3){
+    position: absolute;
+    right: 0px;
+    top: 70%;
+    z-index: 2;
 }

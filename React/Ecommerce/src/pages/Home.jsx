@@ -11,7 +11,7 @@ export default function Home() {
         "https://www.wscubetech.co/ecommerce-api/products.php?categories=mens-shirts",
       )
       .then((res) => {
-        setmen(res.data.data);
+        setmen(res.data.data || []);
       });
   };
 
@@ -21,7 +21,7 @@ export default function Home() {
 
   return (
     <>
-      <div className="max-w-[1320px] border border-1 border-red-500 mx-auto my-5">
+      <div className="max-w-[1320px]  mx-auto my-5">
         <h1 className="text-center text-4xl font-bold text-blue-400 py-3">
           Men's Category
         </h1>
@@ -33,6 +33,7 @@ export default function Home() {
             men.map((v, i) => {
               return (
                 <ProductCard
+                  key={v.id}
                   id={v.id}
                   name={v.name}
                   price={v.price}
